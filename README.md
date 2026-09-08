@@ -11,9 +11,9 @@ Software Developer. Atualmente, sou estagiário de desenvolvimento Full-stack e 
 
 ## Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=php,ts,react,tailwind,java,c)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=php,java,ts,dart,react,tailwind,c)](https://skillicons.dev)
 
-[![My Skills](https://skillicons.dev/icons?i=laravel,nextjs,spring&theme=dark&perline=)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=laravel,spring,flutter,nextjs&theme=dark&perline=)](https://skillicons.dev)
 
 [![My Skills](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev)
 

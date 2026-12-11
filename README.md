@@ -1,42 +1,38 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=150&color=00CED1&section=header&reversal=false&textBg=false"/>
+<h1 align="center">Olá, eu sou o João Jales 👋</h1>
 
-<!-- [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=30&pause=100%&color=00CED1&center=true&vCenter=true&width=1000&lines=Olá!,%20+eu+sou+João+Jales+👋🏽;Software+Developer+👨‍💻)](https://git.io/typing-svg) -->
+<p align="center">
+  Desenvolvedor Full-stack · Fundador da <a href="https://github.com/VanepSoftware">Vanep</a> · Engenharia de Software na UCB
+</p>
 
-Software Developer. Atualmente, sou estagiário de desenvolvimento Full-stack e estudante de Engenharia de Software na <a href="https://ucb.catolica.edu.br/">Universidade Católica de Brasília</a>.
-
-<!-- - 🔭 Estou atualmente desenvolvendo: [Bank-Api](https://github.com/JoaoJales/Bank-transactions-API.git) -->
-<!-- 📚 Atualmente estudando Java e Spring Boot -->
-- 💻 Estagiário de Desenvolvimento Full-stack
-- 📫 Como entrar em contato comigo: [joaoricardocirino@gmail.com] / [Linkedin](https://www.linkedin.com/in/joão-ricardo-cirino)
-
-## Technologies
-
-[![My Skills](https://skillicons.dev/icons?i=php,java,ts,dart,react,tailwind,c)](https://skillicons.dev)
-
-[![My Skills](https://skillicons.dev/icons?i=laravel,spring,flutter,nextjs&theme=dark&perline=)](https://skillicons.dev)
-
-[![My Skills](https://skillicons.dev/icons?i=mysql,postgres)](https://skillicons.dev)
-
-
-## Projects
-
-Aqui estão alguns dos meus projetos:
-
-### [FinTrack](https://github.com/JoaoJales/FinTrack.git)
-**Description:** (PHP) FinTrack é um sistema de controle financeiro pessoal, desenvolvido para ajudar os usuários a gerenciar suas contas, categorizar seus gastos e ter uma visão clara da sua saúde financeira.
-
-## Contact
-
-Você pode me encontrar:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/joão-ricardo-cirino)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](joaoricardocirino@gmail.com)
-<!-- - [Twitter](https://twitter.com/JoaoJales) -->
-<!-- - [Personal Website](https://joaojales.com) -->
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/jo%C3%A3o-ricardo-cirino"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:joaoricardocirino@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
 ---
 
-⭐️ From [JoaoJales](https://github.com/JoaoJales)
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&height=150&color=00CED1&section=footer&reversal=false&textBg=false"/>
+### 🚀 Agora
+
+- **Fundador da [Vanep](https://github.com/VanepSoftware)**: Digitalização de ponta a ponta do transporte escolar por Vans. Rotas, presença, comunicação, pagamentos, contratos e acompanhamento em tempo real num só app, conectando motoristas e famílias. Temos como objetivo acabar com os acordos informais, os atrasos nos pagamentos e a dificuldade de encontrar vans.
+- **Estagiário de Desenvolvimento Full-stack**: atuo em produtos web e mobile, do back-end ao front-end.
+- **Engenharia de Software** na [Universidade Católica de Brasília](https://ucb.catolica.edu.br/).
+
+### 🛠️ Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,ts,nextjs,react,dart,flutter,postgres,docker,tailwind,git&perline=15" alt="Tecnologias"/>
+</p>
+
+### 📌 Projetos
+
+| Projeto | Descrição | Stack |
+| --- | --- | --- |
+| **[Vanep](https://github.com/VanepSoftware)** | A digitalização do transporte escolar: gestão de rotas, alunos, contratos, pagamentos; chat integrado, acompanhamento em tempo real com mini mapa e notificações, etc. | Flutter · Next.js · Java · PostgreSQL |
+| **[FinTrack](https://github.com/JoaoJales/FinTrack)** | Controle financeiro pessoal com contas, categorias, transações e dashboard | Laravel 12 · Livewire 3 · PostgreSQL · Redis · Docker |
+---
+
+<!-- <p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JoaoJales&show_icons=true&hide_border=true&theme=transparent&title_color=00CED1&icon_color=00CED1&hide_title=false&count_private=true" height="150" alt="GitHub stats"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoJales&layout=compact&hide_border=true&theme=transparent&title_color=00CED1" height="150" alt="Linguagens"/>
+</p> -->

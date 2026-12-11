@@ -25,15 +25,6 @@ Aqui estão alguns dos meus projetos:
 ### [FinTrack](https://github.com/JoaoJales/FinTrack.git)
 **Description:** (PHP) FinTrack é um sistema de controle financeiro pessoal, desenvolvido para ajudar os usuários a gerenciar suas contas, categorizar seus gastos e ter uma visão clara da sua saúde financeira.
 
-### [Library-API](https://github.com/JoaoJales/Library-API.git)
-**Description:** (Java) A Library API é um sistema RESTful de gerenciamento para uma biblioteca acadêmica. Simula as principais operações de uma biblioteca real, como empréstimos, devoluções, multas, reservas, controle de livros, autores e cópias.
-
-### [Bank-API](https://github.com/JoaoJales/Bank-API.git)
-**Descrição:** (Java) Bank API é um sistema RESTful, que simula operações bancárias básicas, como: Depósitos, saques, pagamentos, transferências, Consulta de extrato, histórico de transações...
-
-### [Blackjack](https://github.com/JoaoJales/BlackJack.git)
-**Description:** (C) Simulação do jogo de cartas Blackjack (21) com a utlização de threads e semáforos.
-
 ## Contact
 
 Você pode me encontrar:

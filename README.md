@@ -33,6 +33,6 @@
 ---
 
 <!-- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JoaoJales&show_icons=true&hide_border=true&theme=transparent&title_color=00CED1&icon_color=00CED1&hide_title=false&count_private=true" height="150" alt="GitHub stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JoaoJales&layout=compact&hide_border=true&theme=transparent&title_color=00CED1" height="150" alt="Linguagens"/>
-</p> -->
+  <img src="https://github-stats-extended.vercel.app/api?username=JoaoJales&show_icons=true&hide_border=true&theme=transparent&title_color=00CED1&icon_color=00CED1&hide_title=false&count_private=true" height="150" alt="GitHub stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=JoaoJales&layout=compact&hide_border=true&theme=transparent&title_color=00CED1" height="150" alt="Linguagens"/>
+</p>  -->
